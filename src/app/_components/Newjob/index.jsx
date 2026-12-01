@@ -9,7 +9,7 @@ import 'swiper/css/navigation'
 const jobs = [
   {
     id: 1,
-    image: '/img/jobcard-1.png',
+    image: '/img/jobcard-1.jpg',
     title: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
     salary: '月給 148,000円～',
     location: '三重県伊勢市',
@@ -17,7 +17,7 @@ const jobs = [
   },
   {
     id: 2,
-    image: '/img/jobcard-2.png',
+    image: '/img/jobcard-2.jpg',
     title: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
     salary: '月給 148,000円～',
     location: '三重県伊勢市',
@@ -25,7 +25,7 @@ const jobs = [
   },
   {
     id: 3,
-    image: '/img/jobcard-3.png',
+    image: '/img/jobcard-3.jpg',
     title: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
     salary: '月給 148,000円～',
     location: '三重県伊勢市',
@@ -33,7 +33,7 @@ const jobs = [
   },
   {
     id: 4,
-    image: '/img/jobcard-4.png',
+    image: '/img/jobcard-4.jpg',
     title: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
     salary: '月給 148,000円～',
     location: '三重県伊勢市',
@@ -41,7 +41,7 @@ const jobs = [
   },
   {
     id: 5,
-    image: '/img/jobcard-4.png',
+    image: '/img/jobcard-4.jpg',
     title: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
     salary: '月給 148,000円～',
     location: '三重県伊勢市',
@@ -92,13 +92,15 @@ export const NewJob = () => {
                   key={`${job.id}`}
                   className={styles['job-container']}
                 >
-                  <img
-                    src={job.image}
-                    width={370}
-                    height={208}
-                    alt=''
-                    className={styles['job-img']}
-                  />
+                  <div className={styles['job-box']}>
+                    <img
+                      src={job.image}
+                      width={370}
+                      height={208}
+                      alt=''
+                      className={styles['job-box-img']}
+                    />
+                  </div>
                   <h3 className={styles['job-jobtitle']}>{job.title}</h3>
                   <dl className={styles['job-info']}>
                     <dt className={styles['job-info-list']}>給与</dt>

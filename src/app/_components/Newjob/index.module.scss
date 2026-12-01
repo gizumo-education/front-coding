@@ -125,21 +125,34 @@
     }
   }
 
-  &-img {
-    position: relative;
+  &-box {
     display: block;
     width: 100%;
-    max-width: 100%;
-    height: auto;
-    aspect-ratio: 370 / 208;
-    margin-top: sp-vw(35);
-    object-fit: cover;
-    object-position: top;
+    overflow: hidden;
 
     @include media-pc {
-      width: pc-vw(280);
-      height: pc-vw(200);
-      margin-top: 0;
+      border-radius: pc-vw(10);
+    }
+
+    &-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 370 / 208;
+      margin-top: sp-vw(35);
+      object-fit: cover;
+      object-position: center top;
+      border-radius: sp-vw(10);
+      transform-origin: center top;
+
+      @include media-pc {
+        width: pc-vw(280);
+        height: pc-vw(200);
+        aspect-ratio: 280 / 200;
+        margin-top: 0;
+        border-radius: pc-vw(10);
+        transform: scale(1.1);
+      }
     }
   }
 
