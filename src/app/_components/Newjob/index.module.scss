@@ -1,11 +1,32 @@
 @use '@/styles' as *;
 
+.job-slider,
+.swiper {
+  min-width: 0;
+}
+
+.swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
 .job {
-  padding: sp-vw(30) sp-vw(15) sp-vw(60);
+  width: 100%;
+  padding: sp-vw(30) 0 sp-vw(60);
+  scroll-margin-top: sp-vw(70);
   background-color: $color-background-light-blue;
 
   @include media-pc {
-    padding: pc-vw(64) pc-vw(210) pc-vw(67);
+    padding: pc-vw(64) 0 pc-vw(67);
+  }
+
+  &-inner {
+    max-width: sp-vw(370);
+    margin: 0 auto;
+
+    @include media-pc {
+      max-width: pc-vw(1200);
+    }
   }
 
   &-title {
@@ -22,16 +43,14 @@
 
   &-slider {
     position: relative;
+    width: 100%;
+    min-width: 0;
+    max-width: sp-vw(370);
+    overflow-x: hidden;
 
     @include media-pc {
+      max-width: pc-vw(1200);
       margin-top: pc-vw(29);
-    }
-  }
-
-  &-list {
-    @include media-pc {
-      display: flex;
-      gap: pc-vw(20);
     }
   }
 
@@ -68,7 +87,7 @@
     &-right {
       position: absolute;
       top: sp-vw(192);
-      left: sp-vw(328);
+      right: 0;
       z-index: 2;
       display: flex;
       align-items: center;
@@ -80,7 +99,7 @@
 
       @include media-pc {
         top: pc-vw(70);
-        left: pc-vw(1120);
+        right: 0;
         width: pc-vw(60);
         height: pc-vw(60);
       }
@@ -99,37 +118,41 @@
   }
 
   &-container {
-    display: flex;
-    flex-direction: column;
     max-width: sp-vw(370);
 
     @include media-pc {
       max-width: pc-vw(280);
     }
-
-    &:nth-child(n + 2) {
-      display: none;
-
-      @include media-pc {
-        display: block;
-      }
-    }
   }
 
-  &-img {
-    position: relative;
+  &-box {
+    display: block;
     width: 100%;
-    max-width: 100%;
-    height: auto;
-    aspect-ratio: 370 / 208;
-    margin-top: sp-vw(35);
-    object-fit: cover;
-    object-position: top;
+    overflow: hidden;
 
     @include media-pc {
-      width: pc-vw(280);
-      height: pc-vw(200);
-      margin-top: 0;
+      border-radius: pc-vw(10);
+    }
+
+    &-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 370 / 208;
+      margin-top: sp-vw(35);
+      object-fit: cover;
+      object-position: center top;
+      border-radius: sp-vw(10);
+      transform-origin: center top;
+
+      @include media-pc {
+        width: pc-vw(280);
+        height: pc-vw(200);
+        aspect-ratio: 280 / 200;
+        margin-top: 0;
+        border-radius: pc-vw(10);
+        transform: scale(1.1);
+      }
     }
   }
 
