@@ -2,7 +2,7 @@ import styles from './index.module.scss'
 
 export const Keyvisual = () => {
   return (
-    <section className={styles['section']}>
+    <section className={styles['section']} id='keyvisual'>
       <div className={styles['section-inner']}>
         <picture>
           <source
