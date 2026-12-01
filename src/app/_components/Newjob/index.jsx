@@ -95,8 +95,8 @@ export const NewJob = () => {
                   <div className={styles['job-box']}>
                     <img
                       src={job.image}
-                      width={370}
-                      height={208}
+                      width={1000}
+                      height={685}
                       alt=''
                       className={styles['job-box-img']}
                     />

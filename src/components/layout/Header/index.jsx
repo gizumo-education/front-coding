@@ -3,28 +3,27 @@
 import clsx from 'clsx'
 import styles from './index.module.scss'
 import Link from 'next/link'
-import { useRef, useState, useEffect } from 'react'
+import { useRef, useState, useEffect, useCallback } from 'react'
 
 export const Header = () => {
   const btnRef = useRef(null)
   const menuRef = useRef(null)
   const [openMenu, setOpenMenu] = useState(false)
 
+  const updateMenuState = useCallback((nextState) => {
+    setOpenMenu(nextState)
+    document.body.classList.toggle('is-fixed', nextState)
+  }, [])
+
   const handleMenuBtnClick = (e) => {
     e.stopPropagation()
     const nextState = !openMenu
-    setOpenMenu(nextState)
-    if (nextState) {
-      document.body.classList.add('is-fixed')
-    } else {
-      document.body.classList.remove('is-fixed')
-    }
+    updateMenuState(nextState)
   }
 
-  const handleCloseMenu = () => {
-    setOpenMenu(false)
-    document.body.classList.remove('is-fixed')
-  }
+  const handleCloseMenu = useCallback(() => {
+    updateMenuState(false)
+  }, [updateMenuState])
 
   useEffect(() => {
     const handleClickMenu = (e) => {
@@ -40,7 +39,7 @@ export const Header = () => {
     return () => {
       document.removeEventListener('click', handleClickMenu)
     }
-  }, [openMenu])
+  }, [openMenu, handleCloseMenu])
 
   return (
     <header className={styles.header}>
