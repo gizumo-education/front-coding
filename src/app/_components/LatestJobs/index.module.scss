@@ -45,6 +45,9 @@
       width: sp-vw(370);
       height: sp-vw(208);
       margin-bottom: sp-vw(10);
+      object-fit: cover;
+      object-position: 50% 0%;
+      border-radius: sp-vw(10);
     }
 
     &-swiper {

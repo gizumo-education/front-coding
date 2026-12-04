@@ -45,7 +45,7 @@
       box-sizing: border-box;
       height: sp-vw(30);
       background-color: $color-white;
-      border: 1px solid $color-pink;
+      border: sp-vw(1) solid $color-pink;
       border-radius: sp-vw(5);
     }
 

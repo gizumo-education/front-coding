@@ -20,10 +20,14 @@
 
   &-title {
     position: absolute;
-    top: sp-vw(148);
-    left: sp-vw(123);
+    top: sp-vw(150);
+    left: sp-vw(125);
     width: sp-vw(275);
     height: sp-vw(27);
+    font-size: sp-vw(17);
+    font-weight: 700;
+    color: $color-white;
+    text-shadow: sp-vw(0) sp-vw(2) sp-vw(4) rgb(0 0 0 / 25%);
   }
 
   &-description {

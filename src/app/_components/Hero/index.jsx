@@ -1,6 +1,6 @@
 import styles from './index.module.scss'
 
-const Hero = () => {
+export const Hero = () => {
   return (
     <section className={styles['job-hero']}>
       <img
@@ -17,19 +17,10 @@ const Hero = () => {
         width={158}
         height={82}
       />
-      <h1>
-        <img
-          className={styles['job-title']}
-          src='/img/title.png'
-          alt='医療事務求人を探すならギズジョブ'
-          width={275}
-          height={27}
-        />
-      </h1>
+      <h1 className={styles['job-title']}>医療事務求人を探すならギズジョブ</h1>
       <p className={styles['job-description']}>
         現在の求人掲載数：<span className={styles['job-span']}>2,320</span>件
       </p>
     </section>
   )
 }
-export default Hero

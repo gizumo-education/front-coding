@@ -1,12 +1,12 @@
 import styles from './index.module.scss'
 
-const Banner = () => {
+export const Banner = () => {
   return (
     <section className={styles['banner']}>
       <img
         className={styles['banner-img']}
-        src='/img/banner.png'
-        alt='banner'
+        src='/img/banner.jpg'
+        alt=''
         width={400}
         height={75}
       />
@@ -21,5 +21,3 @@ const Banner = () => {
     </section>
   )
 }
-
-export default Banner

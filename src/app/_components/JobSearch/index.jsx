@@ -1,6 +1,6 @@
 import styles from './index.module.scss'
 
-const JobSearch = () => {
+export const JobSearch = () => {
   return (
     <section className={styles['search-container']}>
       <div className={styles['search-wrapper']}>
@@ -75,5 +75,3 @@ const JobSearch = () => {
     </section>
   )
 }
-
-export default JobSearch

@@ -1,13 +1,13 @@
 import styles from './index.module.scss'
 
-const LatestJobs = () => {
+export const LatestJobs = () => {
   return (
     <section className={styles['jobs']}>
       <h2 className={styles['jobs-title']}>新着求人</h2>
       <div className={styles['jobs-wrapper']}>
         <img
           className={styles['jobs-wrapper-bgimg']}
-          src='/img/swiper-1.png'
+          src='/img/swiper-1.jpg'
           alt='求人1'
           width={370}
           height={208}
@@ -56,5 +56,3 @@ const LatestJobs = () => {
     </section>
   )
 }
-
-export default LatestJobs

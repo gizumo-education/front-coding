@@ -6,6 +6,8 @@
   &-img {
     width: sp-vw(400);
     height: sp-vw(75);
+    object-fit: cover;
+    object-position: 50% 70%;
     filter: brightness(0.5);
   }
 
