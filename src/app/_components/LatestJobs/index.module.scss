@@ -1,0 +1,118 @@
+@use '@/styles' as *;
+
+.jobs {
+  padding: sp-vw(30) sp-vw(15) sp-vw(60);
+  background-color: $color-white-blue;
+
+  &-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: sp-vw(35);
+    font-size: sp-vw(25);
+    font-weight: 700;
+  }
+
+  &-wrapper {
+    position: relative;
+    width: sp-vw(370);
+    height: sp-vw(346);
+    margin-bottom: sp-vw(44);
+
+    &::before,
+    &::after {
+      position: absolute;
+      top: sp-vw(157);
+      z-index: 1;
+      width: sp-vw(42);
+      height: sp-vw(42);
+      content: '';
+      background-color: $color-white;
+      border-radius: 50%;
+      opacity: 0.8;
+    }
+
+    &::before {
+      left: 0;
+    }
+
+    &::after {
+      right: 0;
+    }
+
+    &-bgimg {
+      z-index: 0;
+      width: sp-vw(370);
+      height: sp-vw(208);
+      margin-bottom: sp-vw(10);
+    }
+
+    &-swiper {
+      &-l,
+      &-r {
+        position: absolute;
+        top: sp-vw(172);
+        z-index: 2;
+        width: sp-vw(7);
+        height: sp-vw(14);
+      }
+
+      &-l {
+        left: sp-vw(17);
+      }
+
+      &-r {
+        right: sp-vw(17);
+      }
+    }
+
+    &-description {
+      margin-bottom: sp-vw(12);
+      font-size: sp-vw(16);
+      font-weight: 700;
+      line-height: sp-vw(22);
+    }
+
+    &-table {
+      &-flex {
+        display: flex;
+        gap: sp-vw(21);
+        align-items: center;
+        margin-bottom: sp-vw(5);
+
+        &-t {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: sp-vw(60);
+          height: sp-vw(21);
+          font-size: sp-vw(14);
+          text-align: center;
+          background-color: $color-salmon-pink;
+        }
+
+        &-d {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: sp-vw(21);
+          font-size: sp-vw(14);
+        }
+      }
+    }
+  }
+
+  &-submit-button {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: sp-vw(60);
+    font-size: sp-vw(18);
+    font-weight: 700;
+    color: $color-white;
+    background-color: $color-light-pink;
+    border-radius: 9999px;
+  }
+}

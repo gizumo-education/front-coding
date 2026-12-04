@@ -1,0 +1,100 @@
+@use '@/styles' as *;
+
+.search {
+  &-container {
+    width: sp-vw(370);
+    height: sp-vw(240);
+    margin: sp-vw(25) sp-vw(15);
+    background-color: $color-sky-blue;
+    border-radius: sp-vw(10);
+  }
+
+  &-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: sp-vw(16);
+  }
+
+  &-title {
+    margin: sp-vw(15) 0 sp-vw(18);
+    font-size: sp-vw(22);
+    font-weight: 700;
+  }
+
+  &-description {
+    font-size: sp-vw(14);
+  }
+
+  &-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: sp-vw(320);
+    margin-inline: auto;
+
+    &-container {
+      box-sizing: border-box;
+      display: flex;
+      gap: sp-vw(10);
+      width: 100%;
+    }
+
+    &-item,
+    &-input {
+      box-sizing: border-box;
+      height: sp-vw(30);
+      background-color: $color-white;
+      border: 1px solid $color-pink;
+      border-radius: sp-vw(5);
+    }
+
+    &-item {
+      flex: 1;
+      min-width: 0;
+      padding: sp-vw(8) 0 0 sp-vw(7);
+      margin-bottom: sp-vw(15);
+      font-size: sp-vw(12);
+      appearance: none;
+      background-image: url('/img/arrow.png');
+      background-repeat: no-repeat;
+      background-position: right sp-vw(7) center;
+      background-size: sp-vw(12) auto;
+    }
+
+    &-input {
+      width: 100%;
+      padding-inline: sp-vw(6);
+      margin-bottom: sp-vw(19);
+      font-size: sp-vw(14);
+
+      &::placeholder {
+        color: $color-gray;
+      }
+    }
+
+    &-submit {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: sp-vw(160);
+      height: sp-vw(40);
+      padding: sp-vw(10) sp-vw(43) sp-vw(12) sp-vw(45);
+      font-size: sp-vw(18);
+      font-weight: 700;
+      color: $color-white;
+      background-color: $color-light-pink;
+      border-radius: 9999px;
+
+      &-icon {
+        position: absolute;
+        top: sp-vw(11);
+        left: sp-vw(13);
+        width: sp-vw(18);
+        height: auto;
+        filter: brightness(0) invert(1);
+      }
+    }
+  }
+}

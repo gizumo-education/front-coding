@@ -1,0 +1,46 @@
+@use '@/styles' as *;
+
+.job {
+  &-hero {
+    position: relative;
+  }
+
+  &-image {
+    width: sp-vw(400);
+    height: sp-vw(270);
+  }
+
+  &-logo {
+    position: absolute;
+    top: sp-vw(61);
+    left: sp-vw(197);
+    width: sp-vw(158);
+    height: sp-vw(82);
+  }
+
+  &-title {
+    position: absolute;
+    top: sp-vw(148);
+    left: sp-vw(123);
+    width: sp-vw(275);
+    height: sp-vw(27);
+  }
+
+  &-description {
+    position: absolute;
+    top: sp-vw(188);
+    left: sp-vw(190);
+    padding: sp-vw(4) sp-vw(23);
+    font-size: sp-vw(8);
+    line-height: 1.25;
+    color: $color-light-green;
+    background-color: $color-white;
+    border: 1px solid $color-light-green;
+    border-radius: 5px;
+
+    & > .job-span {
+      font-size: sp-vw(16);
+      font-weight: 700;
+    }
+  }
+}

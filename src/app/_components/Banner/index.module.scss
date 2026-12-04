@@ -1,0 +1,30 @@
+@use '@/styles' as *;
+
+.banner {
+  position: relative;
+
+  &-img {
+    width: sp-vw(400);
+    height: sp-vw(75);
+    filter: brightness(0.5);
+  }
+
+  &-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: sp-vw(8);
+    align-items: center;
+    width: 100%;
+    transform: translate(-50%, -50%);
+
+    &-description {
+      font-size: sp-vw(14);
+      font-weight: 400;
+      color: $color-white;
+      opacity: 0.8;
+    }
+  }
+}
