@@ -6,14 +6,14 @@ export const Hero = () => {
       <img
         className={styles['job-image']}
         src='/img/sp-main.png'
-        alt='背景画像'
+        alt=''
         width={400}
         height={270}
       />
       <img
         className={styles['job-logo']}
         src='/img/no1.png'
-        alt='no1'
+        alt='※株式会社●●社実績調査'
         width={158}
         height={82}
       />

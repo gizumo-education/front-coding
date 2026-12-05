@@ -15,14 +15,14 @@ export const LatestJobs = () => {
         <img
           className={styles['jobs-wrapper-swiper-l']}
           src='/img/left.png'
-          alt='left-swiper'
+          alt='前へ'
           width={7}
           height={14}
         />
         <img
           className={styles['jobs-wrapper-swiper-r']}
           src='/img/right.png'
-          alt='right-swipe'
+          alt='次へ'
           width={7}
           height={14}
         />
