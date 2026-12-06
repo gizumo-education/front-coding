@@ -13,7 +13,7 @@ export const Hero = () => {
       <img
         className={styles['job-logo']}
         src='/img/no1.png'
-        alt='※株式会社●●社実績調査'
+        alt='※株式会社●●社実績調査No.1'
         width={158}
         height={82}
       />
