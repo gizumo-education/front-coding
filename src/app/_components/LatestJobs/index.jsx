@@ -1,40 +1,40 @@
 import styles from './index.module.scss'
 
+const images = [
+  {
+    src: '/img/swiper-1.jpg',
+    alt: '求人1',
+    description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
+    salary: '月給 148,000円〜',
+    location: '三重県伊勢市',
+    access: '伊勢市駅 徒歩15分',
+  },
+  {
+    src: '/img/swiper-2.jpg',
+    alt: '求人2',
+    description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
+    salary: '月給 148,000円〜',
+    location: '三重県伊勢市',
+    access: '伊勢市駅 徒歩15分',
+  },
+  {
+    src: '/img/swiper-3.jpg',
+    alt: '求人3',
+    description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
+    salary: '月給 148,000円〜',
+    location: '三重県伊勢市',
+    access: '伊勢市駅 徒歩15分',
+  },
+  {
+    src: '/img/swiper-4.jpg',
+    alt: '求人4',
+    description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
+    salary: '月給 148,000円〜',
+    location: '三重県伊勢市',
+    access: '伊勢市駅 徒歩15分',
+  },
+]
 export const LatestJobs = () => {
-  const images = [
-    {
-      src: '/img/swiper-1.jpg',
-      alt: '求人1',
-      description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
-      salary: '月給 148,000円〜',
-      location: '三重県伊勢市',
-      access: '伊勢市駅 徒歩15分',
-    },
-    {
-      src: '/img/swiper-2.jpg',
-      alt: '求人2',
-      description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
-      salary: '月給 148,000円〜',
-      location: '三重県伊勢市',
-      access: '伊勢市駅 徒歩15分',
-    },
-    {
-      src: '/img/swiper-3.jpg',
-      alt: '求人3',
-      description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
-      salary: '月給 148,000円〜',
-      location: '三重県伊勢市',
-      access: '伊勢市駅 徒歩15分',
-    },
-    {
-      src: '/img/swiper-4.jpg',
-      alt: '求人4',
-      description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
-      salary: '月給 148,000円〜',
-      location: '三重県伊勢市',
-      access: '伊勢市駅 徒歩15分',
-    },
-  ]
   return (
     <section className={styles['jobs']}>
       <h2 className={styles['jobs-title']}>新着求人</h2>
@@ -98,9 +98,9 @@ export const LatestJobs = () => {
           </div>
         ))}
       </div>
-      <button className={styles['jobs-submit-button']}>
+      <a href='/' className={styles['jobs-submit-button']}>
         新着求人一覧をもっと見る
-      </button>
+      </a>
     </section>
   )
 }
