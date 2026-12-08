@@ -7,8 +7,8 @@ export const Banner = () => {
         className={styles['banner-img']}
         src='/img/banner.jpg'
         alt=''
-        width={400}
-        height={75}
+        width={1000}
+        height={685}
       />
       <div className={styles['banner-container']}>
         <p className={styles['banner-container-description']}>

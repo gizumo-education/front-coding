@@ -18,7 +18,7 @@ export const JobSearch = () => {
             defaultValue='医療事務'
           >
             <option value='医療事務'>医療事務</option>
-            <option value='医療事務'>医療事務</option>
+            <option value='医療事務'>調剤事務</option>
             <option value='診療情報管理士'>診療情報管理士</option>
             <option value='歯科助手'>歯科助手</option>
             <option value='歯科事務'>歯科事務</option>
@@ -66,8 +66,8 @@ export const JobSearch = () => {
             className={styles['search-form-submit-icon']}
             src='/icon/search.svg'
             alt=''
-            width={18}
-            height={18}
+            width={8}
+            height={15}
           />
           検索する
         </button>
