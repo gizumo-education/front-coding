@@ -1,3 +1,9 @@
+import { Swiper, SwiperSlide } from 'swiper/react'
+import { Navigation } from 'swiper/modules'
+
+import 'swiper/css'
+import 'swiper/css/navigation'
+
 import styles from './index.module.scss'
 
 const images = [
@@ -33,12 +39,36 @@ const images = [
     location: '三重県伊勢市',
     access: '伊勢市駅 徒歩15分',
   },
+  {
+    src: '/img/swiper-5.jpg',
+    alt: '求人5',
+    description: '平日・夕方までの勤務!伊勢市の伊勢赤十字病院で医療事務求人',
+    salary: '月給 148,000円〜',
+    location: '三重県伊勢市',
+    access: '伊勢市駅 徒歩15分',
+  },
 ]
-export const LatestJobs = () => {
+export const LatestJobs = ({ latestJobsRef }) => {
   return (
-    <section className={styles['jobs']}>
+    <section className={styles['jobs']} ref={latestJobsRef}>
       <h2 className={styles['jobs-title']}>新着求人</h2>
-      <div className={styles['jobs-wrapper']}>
+      <Swiper
+        className={styles['jobs-wrapper']}
+        slidesPerView={1}
+        spaceBetween={20}
+        breakpoints={{
+          768: {
+            slidesPerView: 4,
+          },
+        }}
+        loop={true}
+        modules={[Navigation]}
+        navigation={{
+          addIcons: false,
+          prevEl: `.${styles['jobs-wrapper-swiper-l']}`,
+          nextEl: `.${styles['jobs-wrapper-swiper-r']}`,
+        }}
+      >
         <img
           className={styles['jobs-wrapper-swiper-l']}
           src='/img/left.png'
@@ -54,7 +84,7 @@ export const LatestJobs = () => {
           height={14}
         />
         {images.map(({ src, alt, description, salary, location, access }) => (
-          <div className={styles['jobs-wrapper-li']} key={src}>
+          <SwiperSlide className={styles['jobs-wrapper-li']} key={src}>
             <div className={styles['jobs-wrapper-li-container']}>
               <img
                 className={styles['jobs-wrapper-li-container-img']}
@@ -95,9 +125,9 @@ export const LatestJobs = () => {
                 </div>
               </dl>
             </div>
-          </div>
+          </SwiperSlide>
         ))}
-      </div>
+      </Swiper>
       <a href='/' className={styles['jobs-submit-button']}>
         新着求人一覧をもっと見る
       </a>

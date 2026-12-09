@@ -1,8 +1,8 @@
 @use '@/styles' as *;
 
 .jobs {
-  position: relative;
   padding: sp-vw(30) sp-vw(15) sp-vw(60);
+  scroll-margin-top: sp-vw(70);
   background-color: $color-white-blue;
   @include media-pc {
     width: pc-vw(1600);
@@ -32,9 +32,7 @@
     height: sp-vw(346);
     margin-bottom: sp-vw(44);
     @include media-pc {
-      display: flex;
-      gap: pc-vw(20);
-      width: pc-vw(280);
+      width: 100%;
       height: auto;
       margin-bottom: 0;
     }
@@ -42,8 +40,8 @@
     &::before,
     &::after {
       position: absolute;
-      top: sp-vw(247);
-      z-index: 1;
+      top: sp-vw(157);
+      z-index: 2;
       width: sp-vw(42);
       height: sp-vw(42);
       content: '';
@@ -51,23 +49,23 @@
       border-radius: 50%;
       opacity: 0.8;
       @include media-pc {
-        top: pc-vw(189);
+        top: pc-vw(70);
         width: pc-vw(60);
         height: pc-vw(60);
       }
     }
 
     &::before {
-      left: sp-vw(15);
+      left: sp-vw(0);
       @include media-pc {
-        left: pc-vw(210);
+        left: pc-vw(0);
       }
     }
 
     &::after {
-      right: sp-vw(15);
+      right: sp-vw(0);
       @include media-pc {
-        right: pc-vw(210);
+        right: pc-vw(0);
       }
     }
 
@@ -75,42 +73,34 @@
       &-l,
       &-r {
         position: absolute;
-        top: sp-vw(261);
-        z-index: 2;
+        top: sp-vw(171);
+        z-index: 3;
         width: sp-vw(7);
         height: sp-vw(14);
         @include media-pc {
-          top: pc-vw(204);
+          top: pc-vw(85);
+          z-index: 100;
           width: pc-vw(15);
           height: pc-vw(30);
         }
       }
 
       &-l {
-        left: sp-vw(33);
+        left: sp-vw(18);
         @include media-pc {
-          left: pc-vw(230);
+          left: pc-vw(20);
         }
       }
 
       &-r {
-        right: sp-vw(33);
+        right: sp-vw(18);
         @include media-pc {
-          right: pc-vw(230);
+          right: pc-vw(20);
         }
       }
     }
 
     &-li {
-      & + & {
-        display: none;
-        @include media-pc {
-          &:nth-child(n + 2) {
-            display: block;
-          }
-        }
-      }
-
       &-container {
         @include media-pc {
           flex-shrink: 0;
