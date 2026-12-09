@@ -9,7 +9,7 @@ export const JobSearch = () => {
           働きたい職種・地域・希望給与を入れて検索！
         </p>
       </div>
-      <form aria-label='search-form' className={styles['search-form']}>
+      <div className={styles['search-form']}>
         <div className={styles['search-form-container']}>
           <select
             className={styles['search-form-item']}
@@ -18,7 +18,7 @@ export const JobSearch = () => {
             defaultValue='医療事務'
           >
             <option value='医療事務'>医療事務</option>
-            <option value='医療事務'>医療事務</option>
+            <option value='医療事務'>調剤事務</option>
             <option value='診療情報管理士'>診療情報管理士</option>
             <option value='歯科助手'>歯科助手</option>
             <option value='歯科事務'>歯科事務</option>
@@ -61,17 +61,17 @@ export const JobSearch = () => {
           type='search'
           placeholder='キーワード・企業名・スキルなど'
         />
-        <button className={styles['search-form-submit']} type='submit'>
+        <a href='/' className={styles['search-form-submit']}>
           <img
             className={styles['search-form-submit-icon']}
             src='/icon/search.svg'
             alt=''
-            width={18}
-            height={18}
+            width={8}
+            height={15}
           />
           検索する
-        </button>
-      </form>
+        </a>
+      </div>
     </section>
   )
 }

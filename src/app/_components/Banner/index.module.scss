@@ -9,6 +9,10 @@
     object-fit: cover;
     object-position: 50% 70%;
     filter: brightness(0.5);
+    @include media-pc {
+      width: pc-vw(1600);
+      height: pc-vw(300);
+    }
   }
 
   &-container {
@@ -27,6 +31,9 @@
       font-weight: 400;
       color: $color-white;
       opacity: 0.8;
+      @include media-pc {
+        font-size: pc-vw(25);
+      }
     }
   }
 }
