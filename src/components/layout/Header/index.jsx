@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect, useRef } from 'react'
 
 import clsx from 'clsx'
 import styles from './index.module.scss'
@@ -14,8 +14,37 @@ export const Header = ({ topRef, latestJobsRef }) => {
     ref.current.scrollIntoView({
       behavior: 'smooth',
     })
-    setIsOpen((prev) => !prev)
+    setIsOpen(false)
   }
+
+  const backgroundRef = useRef(null)
+
+  useEffect(() => {
+    if (!isOpen) return
+    const element = backgroundRef.current
+    const handleClick = (e) => {
+      if (e.target === element) {
+        setIsOpen(false)
+      }
+    }
+    element.addEventListener('click', handleClick)
+
+    return () => {
+      element.removeEventListener('click', handleClick)
+    }
+  }, [isOpen])
+
+  useEffect(() => {
+    if (!isOpen) return
+
+    const stopOverflow = document.body.style.overflow
+
+    document.body.style.overflow = 'hidden'
+
+    return () => {
+      document.body.style.overflow = stopOverflow
+    }
+  }, [isOpen])
 
   return (
     <>
@@ -67,7 +96,7 @@ export const Header = ({ topRef, latestJobsRef }) => {
       </header>
       {isOpen ? (
         <section className={styles['hamburger']}>
-          <div className={styles['hamburger-menu']}>
+          <div className={styles['hamburger-menu']} ref={backgroundRef}>
             <a
               href='/'
               className={styles['hamburger-menu-li']}

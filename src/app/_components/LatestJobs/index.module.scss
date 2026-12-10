@@ -37,65 +37,46 @@
       margin-bottom: 0;
     }
 
-    &::before,
-    &::after {
-      position: absolute;
-      top: sp-vw(157);
-      z-index: 2;
-      width: sp-vw(42);
-      height: sp-vw(42);
-      content: '';
-      background-color: $color-white;
-      border-radius: 50%;
-      opacity: 0.8;
-      @include media-pc {
-        top: pc-vw(70);
-        width: pc-vw(60);
-        height: pc-vw(60);
-      }
-    }
-
-    &::before {
-      left: sp-vw(0);
-      @include media-pc {
-        left: pc-vw(0);
-      }
-    }
-
-    &::after {
-      right: sp-vw(0);
-      @include media-pc {
-        right: pc-vw(0);
-      }
-    }
-
     &-swiper {
       &-l,
       &-r {
         position: absolute;
-        top: sp-vw(171);
+        top: sp-vw(157);
         z-index: 3;
-        width: sp-vw(7);
-        height: sp-vw(14);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: sp-vw(42);
+        height: sp-vw(42);
+        padding: 0;
+        cursor: pointer;
+        background-color: rgb(255 255 255 / 80%);
+        border: none;
+        border-radius: 50%;
+
         @include media-pc {
-          top: pc-vw(85);
+          top: pc-vw(70);
           z-index: 100;
-          width: pc-vw(15);
-          height: pc-vw(30);
+          width: pc-vw(60);
+          height: pc-vw(60);
         }
       }
 
       &-l {
-        left: sp-vw(18);
-        @include media-pc {
-          left: pc-vw(20);
-        }
+        left: 0;
       }
 
       &-r {
-        right: sp-vw(18);
+        right: 0;
+      }
+
+      &-img {
+        width: sp-vw(7);
+        height: sp-vw(14);
+
         @include media-pc {
-          right: pc-vw(20);
+          width: pc-vw(15);
+          height: pc-vw(30);
         }
       }
     }
@@ -105,7 +86,7 @@
         @include media-pc {
           flex-shrink: 0;
           flex-direction: row;
-          width: pc-vw(280);
+          width: 100%;
           height: pc-vw(200);
           margin-bottom: pc-vw(8);
           overflow: hidden;
@@ -141,7 +122,7 @@
           font-weight: 700;
           line-height: sp-vw(22);
           @include media-pc {
-            width: pc-vw(280);
+            width: 100%;
             margin-bottom: pc-vw(7);
             font-size: pc-vw(16);
             font-weight: 400;

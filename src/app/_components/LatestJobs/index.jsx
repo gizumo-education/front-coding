@@ -69,20 +69,25 @@ export const LatestJobs = ({ latestJobsRef }) => {
           nextEl: `.${styles['jobs-wrapper-swiper-r']}`,
         }}
       >
-        <img
-          className={styles['jobs-wrapper-swiper-l']}
-          src='/img/left.png'
-          alt='前へ'
-          width={7}
-          height={14}
-        />
-        <img
-          className={styles['jobs-wrapper-swiper-r']}
-          src='/img/right.png'
-          alt='次へ'
-          width={7}
-          height={14}
-        />
+        <button type='button' className={styles['jobs-wrapper-swiper-l']}>
+          <img
+            className={styles['jobs-wrapper-swiper-img']}
+            src='/img/left.png'
+            alt='前へ'
+            width={7}
+            height={14}
+          />
+        </button>
+        <button type='button' className={styles['jobs-wrapper-swiper-r']}>
+          <img
+            className={styles['jobs-wrapper-swiper-img']}
+            src='/img/right.png'
+            alt='次へ'
+            width={7}
+            height={14}
+          />
+        </button>
+
         {images.map(({ src, alt, description, salary, location, access }) => (
           <SwiperSlide className={styles['jobs-wrapper-li']} key={src}>
             <div className={styles['jobs-wrapper-li-container']}>

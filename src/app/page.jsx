@@ -11,7 +11,6 @@ import { Banner } from '@/app/_components/Banner/index'
 const Top = () => {
   const topRef = useRef(null)
   const latestJobsRef = useRef(null)
-
   const scrollRefs = { topRef, latestJobsRef }
 
   return (
