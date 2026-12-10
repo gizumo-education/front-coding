@@ -1,8 +1,8 @@
 import styles from './index.module.scss'
 
-export const Hero = () => {
+export const Hero = ({ topRef }) => {
   return (
-    <section className={styles['job-hero']}>
+    <section className={styles['job-hero']} ref={topRef}>
       <picture className={styles['job-image']}>
         <source
           className={styles['job-image-src']}

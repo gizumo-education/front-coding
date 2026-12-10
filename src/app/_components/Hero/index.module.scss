@@ -4,6 +4,7 @@
   &-hero {
     position: relative;
     width: 100%;
+    scroll-margin-top: sp-vw(70);
     @include media-pc {
       height: pc-vw(500);
       background-color: $color-gray-blue;

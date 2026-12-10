@@ -18,7 +18,7 @@ export const JobSearch = () => {
             defaultValue='医療事務'
           >
             <option value='医療事務'>医療事務</option>
-            <option value='医療事務'>調剤事務</option>
+            <option value='調剤事務'>調剤事務</option>
             <option value='診療情報管理士'>診療情報管理士</option>
             <option value='歯科助手'>歯科助手</option>
             <option value='歯科事務'>歯科事務</option>

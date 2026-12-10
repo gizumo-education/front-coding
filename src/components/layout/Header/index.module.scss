@@ -163,3 +163,36 @@
     background-image: url('/icon/history.svg');
   }
 }
+
+.hamburger {
+  position: fixed;
+  top: sp-vw(70);
+  z-index: 100;
+
+  &-menu {
+    width: sp-vw(400);
+    height: sp-vw(554);
+    padding: sp-vw(57) 0 0 sp-vw(60);
+    background-color: rgb(0 0 0 / 70%);
+    animation: slide-in 0.2s ease-out;
+
+    &-li {
+      display: block;
+      width: fit-content;
+      margin-bottom: sp-vw(38);
+      font-size: sp-vw(22);
+      font-weight: 700;
+      color: $color-white;
+    }
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
